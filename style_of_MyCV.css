@@ -1,0 +1,39 @@
+body{
+  font-family: Arial, Helvetica, sans-serif;
+}
+.my_image{
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  margin-right: 100px;
+}
+.main_info{
+  
+  display: flex;
+  flex-direction: row;
+  
+}
+.assessment{
+  height: 20px;
+}
+.ss{
+  display: block;
+}
+.cflex{
+  width: 600px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+h1{
+ color: darkblue;  
+}
+h2{
+ color: darkred;  
+}
+h3{
+ color: darkgreen;  
+}
+.ss{
+  color: purple;
+}
